@@ -1,0 +1,234 @@
+[
+  {
+    "id": "bady-kapsuly-syuechinfu",
+    "category": "БАДы",
+    "name": "Капсулы Сюэчинфу",
+    "image": "images/Капсулы Сюэчинфу.webp",
+    "descriptionFile": "descriptions/Капсулы Сюэчинфу.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-kapsuly-linchzhi",
+    "category": "БАДы",
+    "name": "Капсулы Линчжи",
+    "image": "images/Капсулы Линчжи.webp",
+    "descriptionFile": "descriptions/Капсулы Линчжи.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-kapsuly-s-kalciem-zhelezom-cinkom-i-selenom",
+    "category": "БАДы",
+    "name": "Капсулы с кальцием, железом, цинком и селеном",
+    "image": "images/Капсулы с кальцием.webp",
+    "descriptionFile": "descriptions/Капсулы с кальцием.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-roza-fohou",
+    "category": "БАДы",
+    "name": "Роза Фохоу",
+    "image": "images/Роза Фохоу.webp",
+    "descriptionFile": "descriptions/Роза Фохоу.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-spirulina",
+    "category": "БАДы",
+    "name": "Спирулина",
+    "image": "images/Спирулина.webp",
+    "descriptionFile": "descriptions/Спирулина.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-eliksir-sancin-fohou",
+    "category": "БАДы",
+    "name": "Эликсир Саньцин Фохоу",
+    "image": "images/Эликсир Саньцин Фохоу.webp",
+    "descriptionFile": "descriptions/Эликсир Саньцин Фохоу.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-eliksir-3-dragocennosti-fohou",
+    "category": "БАДы",
+    "name": "Эликсир 3 драгоценности Фохоу",
+    "image": "images/Эликсир 3 драгоценности Фохоу.webp",
+    "descriptionFile": "descriptions/Эликсир 3 драгоценности Фохоу.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-eliksir-fohou",
+    "category": "БАДы",
+    "name": "Эликсир Фохоу",
+    "image": "images/Эликсир Фохоу.webp",
+    "descriptionFile": "descriptions/Эликсир Фохоу.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-nizkomolekulyarnyj-soevyj-peptid",
+    "category": "БАДы",
+    "name": "Низкомолекулярный соевый пептид",
+    "image": "images/Низкомолекулярный соевый пептид.webp",
+    "descriptionFile": "descriptions/Низкомолекулярный соевый пептид.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-kompleksnyj-belkovyj-protein",
+    "category": "БАДы",
+    "name": "Комплексный белковый протеин",
+    "image": "images/Комплексный белковый протеин.webp",
+    "descriptionFile": "descriptions/Комплексный белковый протеин.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-kofejnyj-napitok-s-kordicepsom-i-kollagenom",
+    "category": "БАДы",
+    "name": "Кофейный напиток с кордицепсом и коллагеном",
+    "image": "images/Кофейный напиток с кордицепсом и коллагеном.webp",
+    "descriptionFile": "descriptions/Кофейный напиток с кордицепсом и коллагеном.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-ledency-so-spirulinoy",
+    "category": "БАДы",
+    "name": "Леденцы со спирулиной",
+    "image": "images/Леденцы со спирулиной.webp",
+    "descriptionFile": "descriptions/Леденцы со спирулиной.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "bady-progrevayushhij-polynnyj-nabor",
+    "category": "БАДы",
+    "name": "Прогревающий полынный набор",
+    "image": "images/Прогревающий полынный набор.webp",
+    "descriptionFile": "descriptions/Прогревающий полынный набор.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "pribory-sauna-ba-gua",
+    "category": "Приборы",
+    "name": "Сауна Ба-гуа",
+    "image": "images/Сауна Ба-гуа.webp",
+    "descriptionFile": "descriptions/Сауна Ба-гуа.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "pribory-aktivator-kletok",
+    "category": "Приборы",
+    "name": "Активатор клеток",
+    "image": "images/Активатор клеток.webp",
+    "descriptionFile": "descriptions/Активатор клеток.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "pribory-massazher-magic-foherb",
+    "category": "Приборы",
+    "name": "Массажер Magic Foherb",
+    "image": "images/Массажер Magic Foherb.webp",
+    "descriptionFile": "descriptions/Массажер Magic Foherb.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "pribory-magnitnyj-poyas",
+    "category": "Приборы",
+    "name": "Магнитный пояс",
+    "image": "images/Магнитный пояс.webp",
+    "descriptionFile": "descriptions/Магнитный пояс.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "pribory-vodorodnyj-sterzhen",
+    "category": "Приборы",
+    "name": "Водородный стержень",
+    "image": "images/Водородный стержень.webp",
+    "descriptionFile": "descriptions/Водородный стержень.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "pribory-pribor-ventun-1-0",
+    "category": "Приборы",
+    "name": "Прибор Вэнтун 1.0",
+    "image": "images/Прибор Вэнтун 1.0.webp",
+    "descriptionFile": "descriptions/Прибор Вэнтун 1.0.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "gigiena-anionovye-prokladki",
+    "category": "Гигиена",
+    "name": "Анионовые прокладки",
+    "image": "images/Анионовые прокладки.webp",
+    "descriptionFile": "descriptions/Анионовые прокладки.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "gigiena-antibakterialnyj-gel-foherb",
+    "category": "Гигиена",
+    "name": "Антибактериальный гель FOHERB",
+    "image": "images/Антибактериальный гель FOHERB.webp",
+    "descriptionFile": "descriptions/Антибактериальный гель FOHERB.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "gigiena-zubnaya-pasta-s-ekstraktom-polyni",
+    "category": "Гигиена",
+    "name": "Зубная паста с экстрактом полыни",
+    "image": "images/Зубная паста с экстрактом полыни.webp",
+    "descriptionFile": "descriptions/Зубная паста с экстрактом полыни.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "kosmetika-omolazhivayushhij-sprej-s-lifting-effektom",
+    "category": "Косметическая продукция",
+    "name": "Омолаживающий спрей с лифтинг эффектом",
+    "image": "images/Омолаживающий спрей с лифтинг эффектом.webp",
+    "descriptionFile": "descriptions/Омолаживающий спрей с лифтинг эффектом.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "kosmetika-massazhnyj-krem-magic-foherb",
+    "category": "Косметическая продукция",
+    "name": "Массажный крем Magic Foherb",
+    "image": "images/Массажный крем Magic Foherb.webp",
+    "descriptionFile": "descriptions/Массажный крем Magic Foherb.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "kosmetika-energeticheskij-krem-magic-foherb",
+    "category": "Косметическая продукция",
+    "name": "Энергетический крем Magic Foherb",
+    "image": "images/Энергетический крем Magic Foherb.webp",
+    "descriptionFile": "descriptions/Энергетический крем Magic Foherb.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "chai-chaj-lyuvej-fohou",
+    "category": "Чаи",
+    "name": "Чай Лювэй Фохоу",
+    "image": "images/Чай Лювэй Фохоу.webp",
+    "descriptionFile": "descriptions/Чай Лювэй Фохоу.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "aksessuary-kompyuternye-ochki",
+    "category": "Аксессуары",
+    "name": "Компьютерные очки",
+    "image": "images/Компьютерные очки.webp",
+    "descriptionFile": "descriptions/Компьютерные очки.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "aksessuary-stelki-s-anionami",
+    "category": "Аксессуары",
+    "name": "Стельки с анионами",
+    "image": "images/Стельки с анионами.webp",
+    "descriptionFile": "descriptions/Стельки с анионами.html",
+    "shortDescription": ""
+  },
+  {
+    "id": "tekstil-energeticheskij-palantin",
+    "category": "Текстиль",
+    "name": "Энергетический палантин",
+    "image": "images/Энергетический палантин.webp",
+    "descriptionFile": "descriptions/Энергетический палантин.html",
+    "shortDescription": ""
+  }
+]

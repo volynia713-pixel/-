@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Просмотр документа</title>
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: rgba(255,255,255,0.08);
+      --stroke: rgba(255,255,255,0.12);
+      --text: #f7f5ef;
+      --muted: rgba(247,245,239,0.72);
+      --accent: #d8c29a;
+      --radius-xl: 28px;
+      --shadow: 0 24px 60px rgba(0,0,0,0.28);
+      --max: 1280px;
+      --nav-h: 64px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      font-family: Inter, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(216,194,154,0.14), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(216,194,154,0.10), transparent 24%),
+        linear-gradient(180deg, #0a0e14 0%, #0d121b 100%);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      min-height: var(--nav-h);
+      backdrop-filter: blur(16px);
+      background: rgba(10,14,20,0.62);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .topbar__inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      min-height: var(--nav-h);
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(216,194,154,0.16);
+      background: rgba(255,255,255,0.03);
+      color: rgba(216,194,154,0.88);
+      font-size: 13px;
+      line-height: 1;
+      transition: 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .back-link:hover {
+      background: rgba(216,194,154,0.10);
+      transform: translateY(-1px);
+    }
+
+    .page {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .viewer-card,
+    .cta-card {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .viewer-head {
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.02);
+    }
+
+    .viewer-frame {
+      width: 100%;
+      height: min(78vh, 980px);
+      border: 0;
+      background: #0f141d;
+      display: block;
+    }
+
+    .viewer-mobile-fallback {
+      display: none;
+    }
+
+    .viewer-mobile-fallback__inner {
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .viewer-mobile-fallback__text {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.5;
+    }
+
+    .cta-card {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .cta-copy h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.1;
+    }
+
+    .cta-copy p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 640px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: 0.25s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn--primary {
+      background: var(--accent);
+      color: #10151f;
+    }
+
+    .btn--primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+    }
+
+    .btn--secondary {
+      background: transparent;
+      border-color: rgba(216,194,154,0.32);
+      color: var(--accent);
+    }
+
+    .btn--secondary:hover {
+      background: rgba(216,194,154,0.12);
+    }
+
+    @media (max-width: 960px) {
+      .cta-card {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-actions {
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .viewer-frame {
+        display: none;
+      }
+
+      .viewer-mobile-fallback {
+        display: block;
+        border-top: 1px solid rgba(255,255,255,0.08);
+        background: rgba(255,255,255,0.02);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar__inner,
+      .page {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .viewer-head {
+        justify-content: flex-start;
+      }
+
+      .cta-card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="back-link" href="presentation.html">← Назад</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="viewer-card">
+      <div class="viewer-head">
+        <a class="btn btn--secondary" href="marketing-plan.pdf" target="_blank" rel="noopener">Открыть PDF отдельно</a>
+      </div>
+
+      <div class="viewer-mobile-fallback">
+        <div class="viewer-mobile-fallback__inner">
+          <p class="viewer-mobile-fallback__text">Для удобного просмотра на телефоне откройте документ отдельным файлом.</p>
+          <a class="btn btn--primary" href="marketing-plan.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+        </div>
+      </div>
+
+      <iframe class="viewer-frame" src="marketing-plan.pdf#view=FitH" title="Просмотр PDF"></iframe>
+    </section>
+
+    <section class="cta-card">
+      <div class="cta-copy">
+        <h2>Готовы обсудить следующий шаг?</h2>
+        <p>Свяжитесь удобным способом и получите разбор формата под ваш старт.</p>
+      </div>
+
+      <div class="cta-actions">
+        <a class="btn btn--primary" href="#" data-profile-link="telegram" target="_blank" rel="noopener">Получить разбор формата</a>
+        <a class="btn btn--secondary" href="leader_viewer.html">Лидерские квалификации</a>
+      </div>
+    </section>
+  </main>
+  <script src="profile.js"></script>
+  <script src="protect.js"></script>
+</body>
+</html>
